@@ -1,0 +1,7 @@
+C:\dev\AdventOfCode\AdventOfCode2026\bin\Debug\AdventOfCode2025.exe.config
+C:\dev\AdventOfCode\AdventOfCode2026\bin\Debug\AdventOfCode2025.exe
+C:\dev\AdventOfCode\AdventOfCode2026\bin\Debug\AdventOfCode2025.pdb
+C:\dev\AdventOfCode\AdventOfCode2026\obj\Debug\AdventOfCode2026.csproj.AssemblyReference.cache
+C:\dev\AdventOfCode\AdventOfCode2026\obj\Debug\AdventOfCode2026.csproj.CoreCompileInputs.cache
+C:\dev\AdventOfCode\AdventOfCode2026\obj\Debug\AdventOfCode2025.exe
+C:\dev\AdventOfCode\AdventOfCode2026\obj\Debug\AdventOfCode2025.pdb
