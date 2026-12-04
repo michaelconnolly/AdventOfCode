@@ -1,10 +1,5 @@
 ﻿using System;
-using System.ComponentModel;
-using System.Diagnostics;
 using System.IO;
-using System.Runtime.CompilerServices;
-using System.Runtime.Remoting.Contexts;
-using System.Threading;
 
 
 namespace AdventOfCode2026 {
@@ -16,8 +11,8 @@ namespace AdventOfCode2026 {
 
         static void Main(string[] args) {
 
-            Day01();
-        
+            //Day01();
+            Day02();
 
             // Keep the console window open.
             Console.WriteLine("\nPress any key to exit.");
@@ -48,6 +43,16 @@ namespace AdventOfCode2026 {
           
             Console.WriteLine("Question One: " + containerManager.QuestionOne());
             Console.WriteLine("Question Two: " + containerManager.QuestionTwo());
+        }
+
+
+        static void Day02() {
+
+            string input = GetInputDataAll("input_02.txt");
+            WaypointManager waypointManager = new WaypointManager(input);
+
+            Console.WriteLine("Question One: " + waypointManager.QuestionOne());
+            Console.WriteLine("Question Two: " + waypointManager.QuestionTwo());
         }
     }
 }

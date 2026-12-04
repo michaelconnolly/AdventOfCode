@@ -6,8 +6,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{EF66C26F-C67C-4BE7-BEC2-8836C4593EDA}</ProjectGuid>
     <OutputType>Exe</OutputType>
-    <RootNamespace>AdventOfCode2025</RootNamespace>
-    <AssemblyName>AdventOfCode2025</AssemblyName>
+    <RootNamespace>AdventOfCode2026</RootNamespace>
+    <AssemblyName>AdventOfCode2026</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
@@ -33,6 +33,9 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>AdventOfCode2026.Program</StartupObject>
+  </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
@@ -45,6 +48,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="classes\ContainerManager.cs" />
+    <Compile Include="classes\WaypointManager.cs" />
     <Compile Include="Program.cs" />
   </ItemGroup>
   <ItemGroup>
